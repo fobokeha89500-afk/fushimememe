@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mr.xu\\Desktop\\chajian\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mr.xu\\Desktop\\chajian\\chajian\\popup\\popup.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:chajian\\popup\\popup.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mr.xu\\Desktop\\chajian\\chajian\\popup\\popup.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:chajian\\popup\\popup.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mr.xu\\Desktop\\chajian\\chajian\\content\\content.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:chajian\\content\\content.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "content.js",
+              "DocumentMoniker": "C:\\Users\\Mr.xu\\Desktop\\chajian\\chajian\\content\\content.js",
+              "RelativeDocumentMoniker": "chajian\\content\\content.js",
+              "ToolTip": "C:\\Users\\Mr.xu\\Desktop\\chajian\\chajian\\content\\content.js",
+              "RelativeToolTip": "chajian\\content\\content.js",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-19T10:18:56.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "popup.html",
+              "DocumentMoniker": "C:\\Users\\Mr.xu\\Desktop\\chajian\\chajian\\popup\\popup.html",
+              "RelativeDocumentMoniker": "chajian\\popup\\popup.html",
+              "ToolTip": "C:\\Users\\Mr.xu\\Desktop\\chajian\\chajian\\popup\\popup.html",
+              "RelativeToolTip": "chajian\\popup\\popup.html",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-19T10:16:48.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "popup.js",
+              "DocumentMoniker": "C:\\Users\\Mr.xu\\Desktop\\chajian\\chajian\\popup\\popup.js",
+              "RelativeDocumentMoniker": "chajian\\popup\\popup.js",
+              "ToolTip": "C:\\Users\\Mr.xu\\Desktop\\chajian\\chajian\\popup\\popup.js",
+              "RelativeToolTip": "chajian\\popup\\popup.js",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAEwBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-19T10:16:42.558Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

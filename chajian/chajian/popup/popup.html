@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <nav class="popup-nav">
+    <button class="popup-nav-tab active" data-tab="bloom">Bloom</button>
+    <button class="popup-nav-tab" data-tab="he">同态加密</button>
+  </nav>
+
+  <div id="bloom-tab" class="popup-tab active">
+    <h3>Bloom 审查</h3>
+    <div class="row">
+      <span>状态：</span>
+      <span id="bloom-statusBadge" class="badge">未知</span>
+    </div>
+    <div class="row">
+      <span>审查关键词数：</span>
+      <input type="number" id="bloom-tokenLimit" min="0" placeholder="0=全部" style="width:80px;">
+    </div>
+    <div class="btns">
+      <button id="bloom-initBtn">初始化（获取 Key）</button>
+      <button id="bloom-startBtn">启动监听</button>
+      <button id="bloom-stopBtn" class="danger">停止监听</button>
+    </div>
+    <div class="row">
+      <span>k：</span>
+      <span id="bloom-kValue">-</span>
+    </div>
+    <h4>当前 Key：</h4>
+    <pre id="bloom-keyDisplay">(暂无)</pre>
+    <div class="hint" id="bloom-hint"></div>
+  </div>
+
+  <div id="he-tab" class="popup-tab">
+    <h3>同态加密审查</h3>
+    <div class="row">
+      <span>状态：</span>
+      <span id="he-statusBadge" class="badge">未知</span>
+    </div>
+    <div class="row">
+      <span>审查关键词数：</span>
+      <input type="number" id="he-tokenLimit" min="0" placeholder="0=全部" style="width:80px;">
+    </div>
+    <div class="btns">
+      <button id="he-initBtn">初始化（获取密钥）</button>
+      <button id="he-startBtn">启动监听</button>
+      <button id="he-stopBtn" class="danger">停止监听</button>
+    </div>
+    <h4>公钥：</h4>
+    <pre id="he-pkDisplay">(暂无)</pre>
+    <div class="hint" id="he-hint"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
