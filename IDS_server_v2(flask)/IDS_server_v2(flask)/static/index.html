@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>内容审查控制台</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">内容审查控制台</div>
+    <div class="nav-tabs">
+      <button class="nav-tab active" data-tab="bloom">Bloom 过滤器</button>
+      <button class="nav-tab" data-tab="he">同态加密</button>
+    </div>
+  </nav>
+
+  <section id="bloom-section" class="tab-section active">
+    <header class="topbar">
+      <div class="title">
+        <div class="h1">Bloom 过滤器审查</div>
+        <div class="sub">基于 BloomFilter 的规则库命中检测</div>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="label">最近20条</div>
+          <div class="value" id="bloom-statTotal">-</div>
+        </div>
+        <div class="stat">
+          <div class="label">命中条数</div>
+          <div class="value danger" id="bloom-statHit">-</div>
+        </div>
+        <div class="stat">
+          <div class="label">未命中条数</div>
+          <div class="value" id="bloom-statNoHit">-</div>
+        </div>
+      </div>
+    </header>
+    <section class="controls">
+      <button id="bloom-configToggleBtn" class="ghost">⚙ 配置</button>
+      <label class="chk">
+        <input type="checkbox" id="bloom-onlyHit">
+        仅显示命中
+      </label>
+      <label class="chk">
+        <input type="checkbox" id="bloom-showCounts" checked>
+        显示命中计数
+      </label>
+      <label class="chk">
+        刷新间隔：
+        <select id="bloom-intervalSel">
+          <option value="1000">1s</option>
+          <option value="2000">2s</option>
+          <option value="3000" selected>3s</option>
+          <option value="5000">5s</option>
+        </select>
+      </label>
+      <button id="bloom-refreshBtn">手动刷新</button>
+      <button id="bloom-clearBtn" class="ghost">清空显示</button>
+      <div class="right">
+        <span class="badge" id="bloom-connBadge">连接中...</span>
+      </div>
+    </section>
+    <main>
+      <div id="bloom-results" class="results"></div>
+    </main>
+    <div id="bloom-drawerBackdrop" class="backdrop hidden"></div>
+    <aside id="bloom-configDrawer" class="drawer hidden" aria-hidden="true">
+      <div class="drawer-header">
+        <div>
+          <div class="drawer-title">Bloom 过滤器配置</div>
+          <div class="drawer-sub">设置规则集合和哈希函数参数</div>
+        </div>
+        <button id="bloom-drawerCloseBtn" class="ghost">✕</button>
+      </div>
+      <div class="drawer-body">
+        <div class="panel">
+          <div class="panel-title">选择规则集合</div>
+          <div id="bloom-setList" class="setList"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-title collapsible" id="bloom-hmacToggle">
+            <span>哈希函数配置</span>
+            <span class="collapsibleIcon">▼</span>
+          </div>
+          <div id="bloom-hmacContent" class="collapsibleContent">
+            <div class="panel-row">
+              <div class="panel-label">k（哈希函数数量）</div>
+              <div class="panel-control">
+                <input type="range" min="1" max="10" value="3" id="bloom-kSlider">
+                <span class="mono" id="bloom-kValue">3</span>
+              </div>
+            </div>
+            <div id="bloom-seedContainer" class="seedContainer"></div>
+          </div>
+        </div>
+        <div class="panel-actions">
+          <button id="bloom-loadConfigBtn" class="ghost">重新加载</button>
+          <button id="bloom-applyConfigBtn">应用配置</button>
+        </div>
+        <div class="panel-hint" id="bloom-configHint"></div>
+      </div>
+    </aside>
+  </section>
+
+  <section id="he-section" class="tab-section">
+    <header class="topbar">
+      <div class="title">
+        <div class="h1">同态加密审查</div>
+        <div class="sub">基于 Paillier 同态加密的规则库命中检测</div>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="label">最近20条</div>
+          <div class="value" id="he-statTotal">-</div>
+        </div>
+        <div class="stat">
+          <div class="label">命中条数</div>
+          <div class="value danger" id="he-statHit">-</div>
+        </div>
+        <div class="stat">
+          <div class="label">未命中条数</div>
+          <div class="value" id="he-statNoHit">-</div>
+        </div>
+      </div>
+    </header>
+    <section class="controls">
+      <button id="he-configToggleBtn" class="ghost">⚙ 配置</button>
+      <label class="chk">
+        <input type="checkbox" id="he-onlyHit">
+        仅显示命中
+      </label>
+      <label class="chk">
+        <input type="checkbox" id="he-showCounts" checked>
+        显示命中计数
+      </label>
+      <label class="chk">
+        刷新间隔：
+        <select id="he-intervalSel">
+          <option value="1000">1s</option>
+          <option value="2000">2s</option>
+          <option value="3000" selected>3s</option>
+          <option value="5000">5s</option>
+        </select>
+      </label>
+      <button id="he-refreshBtn">手动刷新</button>
+      <button id="he-clearBtn" class="ghost">清空显示</button>
+      <div class="right">
+        <span class="badge" id="he-connBadge">连接中...</span>
+      </div>
+    </section>
+    <main>
+      <div id="he-results" class="results"></div>
+    </main>
+    <div id="he-drawerBackdrop" class="backdrop hidden"></div>
+    <aside id="he-configDrawer" class="drawer hidden" aria-hidden="true">
+      <div class="drawer-header">
+        <div>
+          <div class="drawer-title">同态加密配置</div>
+          <div class="drawer-sub">选择规则集合、词数限制和 HMAC 密钥种子</div>
+        </div>
+        <button id="he-drawerCloseBtn" class="ghost">✕</button>
+      </div>
+      <div class="drawer-body">
+        <div class="panel">
+          <div class="panel-title">HMAC 密钥配置</div>
+          <div class="panel-row">
+            <div class="panel-label">HMAC 密钥种子</div>
+            <div class="panel-control">
+              <input type="range" min="1" max="1000" value="42" id="he-seedSlider">
+              <span class="mono" id="he-seedValue">42</span>
+            </div>
+          </div>
+          <div class="panel-title">选择规则集合</div>
+          <div id="he-setList" class="setList"></div>
+          <div class="panel-actions">
+            <button id="he-loadConfigBtn" class="ghost">重新加载</button>
+            <button id="he-applyConfigBtn">应用配置</button>
+          </div>
+          <div class="panel-hint" id="he-configHint"></div>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
